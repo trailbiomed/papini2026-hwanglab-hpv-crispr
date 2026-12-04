@@ -1,0 +1,47 @@
+name: ci-python
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v3
+        with:
+          python-version: "3.13"
+
+      - name: Sync
+        run: uv sync
+
+      - name: Lint
+        run: uv run ruff check .
+
+      - name: Typecheck
+        run: uv run pyright
+
+      - name: Test
+        run: uv run pytest
+
+      # The figures are committed, so a change that alters them must show that in the diff rather
+      # than leaving the repo and the manuscript disagreeing. The rules live in the Makefile so a
+      # contributor runs exactly this check: a PNG, a table, or the set of files that differs
+      # fails; a PDF whose bytes alone moved with the runner's CPU is reported.
+      - name: Rebuild figures and tables and compare with the committed ones
+        run: make figures-check
+
+      # On a failed check, keep what this runner drew, so a figure that differs across machines
+      # can be compared with the committed one rather than only named.
+      - name: Upload rebuilt figures
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rebuilt-figures
+          path: figures/output/**/*.png
+          retention-days: 14

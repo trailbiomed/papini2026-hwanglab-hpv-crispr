@@ -1,0 +1,155 @@
+{
+  "experimentName": "CP-5_2",
+  "organism": "Homo sapiens",
+  "cellType": "primary keratinocytes",
+  "cellLine": "16E6/E7 HFK",
+  "description": "Genome-wide CRISPRi screen in primary human epithelial cells immortalized by HPV E6 and E7 (Aim 1)",
+  "experimentType": "crispr_i",
+  "libraryId": "CP0055",
+  "libraryName": "Dolcetto Set A",
+  "scientist": "Danny Papini",
+  "notes": "Genome-wide CRISPRi screen to identify host genes that control the growth of primary human keratinocytes immortalized by HPV E6 and E7 (Donor 1 and 2).  Continuously passage (sub-culture) the transduced cells (E6/E7+dCas9-KRAB+sgRNAs) every 3 days. Genomic DNAs from the left-over cells of select passages as outputs.",
+  "samples": [
+    {
+      "sampleId": "1",
+      "sampleLabel": "pDNA-1",
+      "selectionStrategy": "none",
+      "treatment": "control_library",
+      "timepoint": "NA"
+    },
+    {
+      "sampleId": "2",
+      "sampleLabel": "pDNA-2",
+      "selectionStrategy": "none",
+      "treatment": "control_library",
+      "timepoint": "NA"
+    },
+    {
+      "sampleId": "3",
+      "sampleLabel": "D24-1",
+      "selectionStrategy": "proliferation",
+      "treatment": "HPV16 E6/E7",
+      "timepoint": "Day 24"
+    },
+    {
+      "sampleId": "4",
+      "sampleLabel": "D24-2",
+      "selectionStrategy": "proliferation",
+      "treatment": "HPV16 E6/E7",
+      "timepoint": "Day 24"
+    },
+    {
+      "sampleId": "5",
+      "sampleLabel": "D27-1",
+      "selectionStrategy": "proliferation",
+      "treatment": "HPV16 E6/E7",
+      "timepoint": "Day 27"
+    },
+    {
+      "sampleId": "6",
+      "sampleLabel": "D27-2",
+      "selectionStrategy": "proliferation",
+      "treatment": "HPV16 E6/E7",
+      "timepoint": "Day 27"
+    },
+    {
+      "sampleId": "7",
+      "sampleLabel": "D30-1",
+      "selectionStrategy": "proliferation",
+      "treatment": "HPV16 E6/E7",
+      "timepoint": "Day 30"
+    },
+    {
+      "sampleId": "8",
+      "sampleLabel": "D30-2",
+      "selectionStrategy": "proliferation",
+      "treatment": "HPV16 E6/E7",
+      "timepoint": "Day 30"
+    },
+    {
+      "sampleId": "9",
+      "sampleLabel": "D36-1",
+      "selectionStrategy": "proliferation",
+      "treatment": "HPV16 E6/E7",
+      "timepoint": "Day 36"
+    },
+    {
+      "sampleId": "10",
+      "sampleLabel": "D36-2",
+      "selectionStrategy": "proliferation",
+      "treatment": "HPV16 E6/E7",
+      "timepoint": "Day 36"
+    },
+    {
+      "sampleId": "11",
+      "sampleLabel": "D39-1",
+      "selectionStrategy": "proliferation",
+      "treatment": "HPV16 E6/E7",
+      "timepoint": "Day 39"
+    },
+    {
+      "sampleId": "12",
+      "sampleLabel": "D39-2",
+      "selectionStrategy": "proliferation",
+      "treatment": "HPV16 E6/E7",
+      "timepoint": "Day 39"
+    },
+    {
+      "sampleId": "13",
+      "sampleLabel": "D42-1",
+      "selectionStrategy": "proliferation",
+      "treatment": "HPV16 E6/E7",
+      "timepoint": "Day 42"
+    },
+    {
+      "sampleId": "14",
+      "sampleLabel": "D42-2",
+      "selectionStrategy": "proliferation",
+      "treatment": "HPV16 E6/E7",
+      "timepoint": "Day 42"
+    },
+    {
+      "sampleId": "15",
+      "sampleLabel": "D48-1",
+      "selectionStrategy": "proliferation",
+      "treatment": "HPV16 E6/E7",
+      "timepoint": "Day 48"
+    },
+    {
+      "sampleId": "16",
+      "sampleLabel": "D48-2",
+      "selectionStrategy": "proliferation",
+      "treatment": "HPV16 E6/E7",
+      "timepoint": "Day 48"
+    },
+    {
+      "sampleId": "17",
+      "sampleLabel": "D54-1",
+      "selectionStrategy": "proliferation",
+      "treatment": "HPV16 E6/E7",
+      "timepoint": "Day 54"
+    },
+    {
+      "sampleId": "18",
+      "sampleLabel": "D54-2",
+      "selectionStrategy": "proliferation",
+      "treatment": "HPV16 E6/E7",
+      "timepoint": "Day 54"
+    },
+    {
+      "sampleId": "19",
+      "sampleLabel": "D60-1",
+      "selectionStrategy": "proliferation",
+      "treatment": "HPV16 E6/E7",
+      "timepoint": "Day 60"
+    },
+    {
+      "sampleId": "20",
+      "sampleLabel": "D60-2",
+      "selectionStrategy": "proliferation",
+      "treatment": "HPV16 E6/E7",
+      "timepoint": "Day 60"
+    }
+  ],
+  "comparisons": []
+}

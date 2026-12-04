@@ -1,0 +1,29 @@
+{
+  "experimentName": "CP-14_1",
+  "organism": "Homo sapiens",
+  "cellType": "primary keratinocytes",
+  "cellLine": "16E6/E7 HFK",
+  "description": "Genome-wide CRISPRa anoikis-resistance screen in primary human epithelial cells immortalized by HPV E6 and E7 (Aim 2)",
+  "experimentType": "crispr_a",
+  "libraryId": "CP0052",
+  "libraryName": "Calabrese Set A",
+  "scientist": "Danny Papini",
+  "notes": "Genome-wide CRISPRa screen to identify host genes involved in anchorage-independent growth of primary human keratinocytes HFK5139 (Donor 1) & HFK5137 (Donor 2) immortalized by HPV E6 and E7 and following 60 days of continuous passage (starting from Aim1 D60 frozen cells; Donors 1&2 combined as biological replicates).  Set up anoikis-resistance assay of the library transduced cells and wait until enough colonies form, starting from Aim1 D60 frozen cells. Combines Donor 1 (HFK5139) and Donor 2 (HFK5137) as biological replicates.",
+  "samples": [
+    { "sampleId": "1", "sampleLabel": "5137_D84", "selectionStrategy": "proliferation", "treatment": "HPV16 E6/E7", "timepoint": "Day 84" },
+    { "sampleId": "2", "sampleLabel": "5137_D70", "selectionStrategy": "proliferation", "treatment": "HPV16 E6/E7", "timepoint": "Day 70" },
+    { "sampleId": "3", "sampleLabel": "5139_D84", "selectionStrategy": "proliferation", "treatment": "HPV16 E6/E7", "timepoint": "Day 84" },
+    { "sampleId": "4", "sampleLabel": "5139_D70", "selectionStrategy": "proliferation", "treatment": "HPV16 E6/E7", "timepoint": "Day 70" },
+    { "sampleId": "5", "sampleLabel": "pDNA", "selectionStrategy": "none", "treatment": "control_library", "timepoint": "NA" }
+  ],
+  "comparisons": [
+    {
+      "comparisonId": 1,
+      "comparisonLabel": "D70 v D84",
+      "interpretation": "compare D70 sample to D84 to identify genes that are critical for the anchorage-independent growth of HPV E6/E7 immortalized keratinocytes (Donors 1&2 as biological replicates)",
+      "direction": "enrichment",
+      "test": ["5137_D84", "5139_D84"],
+      "control": ["5137_D70", "5139_D70"]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+gene,screen,modality,comparison,lfc,selection,fdr,direction,hit,num
+MYC,CP-12_1,CRISPRi,fresh D43 vs D26,-3.677,neg,1.0,supports,False,6
+MYC,CP-13_1,CRISPRi,frozen D84/88 vs D70/74,-1.9446,neg,1.0,supports,False,6
+MYC,CP-14_1,CRISPRa,frozen D84 vs D70,0.28775,pos,0.933056,supports,False,6
+PTPN14,CP-12_1,CRISPRi,fresh D43 vs D26,-1.1398,neg,1.0,supports,False,6
+PTPN14,CP-13_1,CRISPRi,frozen D84/88 vs D70/74,-3.2885,neg,0.909715,supports,False,6
+PTPN14,CP-14_1,CRISPRa,frozen D84 vs D70,-1.4555,neg,0.97835,restricts,False,6
+RB1,CP-12_1,CRISPRi,fresh D43 vs D26,-1.4906,neg,1.0,supports,False,6
+RB1,CP-13_1,CRISPRi,frozen D84/88 vs D70/74,-2.1332,neg,1.0,supports,False,6
+RB1,CP-14_1,CRISPRa,frozen D84 vs D70,-1.5103,neg,0.999999,restricts,False,4
+UBE3A,CP-12_1,CRISPRi,fresh D43 vs D26,-3.0339,neg,1.0,supports,False,6
+UBE3A,CP-13_1,CRISPRi,frozen D84/88 vs D70/74,-2.1267,neg,0.942928,supports,False,6
+UBE3A,CP-14_1,CRISPRa,frozen D84 vs D70,-1.9637,neg,0.999999,restricts,False,6
+ZER1,CP-12_1,CRISPRi,fresh D43 vs D26,-3.5993,neg,0.685358,supports,False,6
+ZER1,CP-13_1,CRISPRi,frozen D84/88 vs D70/74,-2.1423,neg,1.0,supports,False,6
+ZER1,CP-14_1,CRISPRa,frozen D84 vs D70,-2.4432,neg,0.970687,restricts,False,4

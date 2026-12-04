@@ -1,0 +1,28 @@
+{
+  "experimentName": "CP-12_1",
+  "organism": "Homo sapiens",
+  "cellType": "primary keratinocytes",
+  "cellLine": "16E6/E7 HFK",
+  "description": "Genome-wide CRISPRi anoikis-resistance screen in freshly transduced primary human epithelial cells immortalized by HPV E6 and E7 (Aim 2)",
+  "experimentType": "crispr_i",
+  "libraryId": "CP0055",
+  "libraryName": "Dolcetto Set A",
+  "scientist": "Danny Papini",
+  "notes": "Genome-wide CRISPRi screen to identify host genes involved in anchorage-independent growth of freshly transduced primary human keratinocytes HFK5139 (Donor 1) & HFK5137 (Donor 2) immortalized by HPV E6 and E7 (Donors 1&2 combined as biological replicates).  Set up anoikis-resistance assay of the library transduced cells and wait until enough colonies form, using freshly transduced cells. Combines Donor 1 (CP-8_1, HFK5139) and Donor 2 (CP-10_1, HFK5137) as biological replicates; sample suffix -1 = Donor 1, -2 = Donor 2. Donor-2-only timepoint fresh_D40-2 is present in the counts file but not used in any comparison.",
+  "samples": [
+    { "sampleId": "1", "sampleLabel": "fresh_D26-1", "selectionStrategy": "proliferation", "treatment": "HPV16 E6/E7", "timepoint": "Day 26" },
+    { "sampleId": "2", "sampleLabel": "fresh_D43-1", "selectionStrategy": "proliferation", "treatment": "HPV16 E6/E7", "timepoint": "Day 43" },
+    { "sampleId": "3", "sampleLabel": "fresh_D26-2", "selectionStrategy": "proliferation", "treatment": "HPV16 E6/E7", "timepoint": "Day 26" },
+    { "sampleId": "4", "sampleLabel": "fresh_D43-2", "selectionStrategy": "proliferation", "treatment": "HPV16 E6/E7", "timepoint": "Day 43" }
+  ],
+  "comparisons": [
+    {
+      "comparisonId": 1,
+      "comparisonLabel": "D26 v D43",
+      "interpretation": "compare D26 sample to D43 to identify genes that are critical for the anchorage-independent growth of HPV E6/E7 immortalized keratinocytes (Donors 1&2 as biological replicates)",
+      "direction": "enrichment",
+      "test": ["fresh_D43-1", "fresh_D43-2"],
+      "control": ["fresh_D26-1", "fresh_D26-2"]
+    }
+  ]
+}

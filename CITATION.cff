@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the preprint below."
+title: "Analysis code and data for: Paired genome-wide CRISPRi and CRISPRa screens in primary human keratinocytes expressing HPV16 E6/E7 identify host dependencies and restraints on growth and anoikis resistance"
+type: software
+license: MIT
+authors: &authors
+  - given-names: Danny
+    family-names: Papini
+    affiliation: "Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA"
+  - given-names: Leah B
+    family-names: Soriaga
+    affiliation: "Trail Biomed, 1066 Epalinges, Switzerland"
+  - given-names: Chukwudumebi
+    family-names: Okonkwo
+    affiliation: "Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA"
+  - given-names: Kyoungwha
+    family-names: Pang
+    affiliation: "Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA"
+  - given-names: Jayoung
+    family-names: Choi
+    affiliation: "Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA"
+  - given-names: Kathryn E
+    family-names: Woods
+    affiliation: "Tufts University School of Medicine, Boston, MA 02111, USA"
+  - given-names: Zeyu
+    family-names: Zhu
+    affiliation: "Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA"
+  - given-names: Suji
+    family-names: Kim
+    affiliation: "Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA"
+  - given-names: Alina Xiaoyu
+    family-names: Yang
+    affiliation: "Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA"
+  - given-names: Karl
+    family-names: Munger
+    affiliation: "Tufts University School of Medicine, Boston, MA 02111, USA"
+  - given-names: Elizabeth A
+    family-names: White
+    affiliation: "Tufts University School of Medicine, Boston, MA 02111, USA"
+  - given-names: Amalio
+    family-names: Telenti
+    affiliation: "Trail Biomed, 1066 Epalinges, Switzerland"
+  - given-names: Seungmin
+    family-names: Hwang
+    affiliation: "Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA"
+preferred-citation:
+  type: article
+  status: preprint
+  title: "Paired genome-wide CRISPRi and CRISPRa screens in primary human keratinocytes expressing HPV16 E6/E7 identify host dependencies and restraints on growth and anoikis resistance"
+  authors: *authors

@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# marimo
+__marimo__/
+
+# Claude-generated markdown artifacts
+markdown_artifacts/
+
+# Claude Code per-user overrides (committed .claude/settings.json is the shared default)
+.claude/settings.local.json
+
+# Scratch
+.cache/
+notebooks/rendered/

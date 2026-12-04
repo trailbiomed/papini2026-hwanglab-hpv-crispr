@@ -1,0 +1,7 @@
+screen,modality,comparison,selection,direction,gene_hits,control_hits,common_essential_hits
+CP-12_1,CRISPRi,fresh D43 vs D26,neg,supports,93,1,72
+CP-12_1,CRISPRi,fresh D43 vs D26,pos,restricts,11,0,0
+CP-13_1,CRISPRi,frozen D84/88 vs D70/74,neg,supports,0,0,0
+CP-13_1,CRISPRi,frozen D84/88 vs D70/74,pos,restricts,4,0,0
+CP-14_1,CRISPRa,frozen D84 vs D70,neg,restricts,0,0,0
+CP-14_1,CRISPRa,frozen D84 vs D70,pos,supports,1,0,0
